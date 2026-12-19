@@ -1837,7 +1837,7 @@ function showClock(){
 }
 
 /* ---------- lyrics ---------- */
-const CREDIT=/^(作词|作曲|编曲|制作|监制|混音|母带|和声|吉他|贝斯|鼓|录音|弦乐|出品|发行|词版权|曲版权|录音作品|联合出品|版权|OP|SP|ISRC|producer|produced by|composer|composed by|lyricist|lyrics by|lyrics|written by|arrange|arranged by|mix|mixed by|master|كلمات|ألحان|الحان|توزيع|غناء|مكساج|ماستر|מילים|לחן|עיבוד)[^:：]{0,14}[:：]/i;
+const CREDIT=/^(作词|作曲|编曲|制作|监制|混音|母带|和声|和音|人声|配唱|吉他|贝斯|鼓|录音|弦乐|乐器|演奏|音频|后期|出品|发行|宣发|营销|企划|统筹|封面|插画|设计|词曲|编配|词版权|曲版权|录音作品|联合出品|版权|OP|SP|ISRC|producer|produced by|composer|composed by|lyricist|lyrics by|lyrics|written by|arrange|arranged by|mix|mixed by|master|كلمات|ألحان|الحان|توزيع|غناء|مكساج|ماستر|מילים|לחן|עיבוד)[^:：]{0,14}[:：]/i;
 /* some lyric sources send HTML codes (&apos; &amp; &#39; ...): turn them back into the real characters */
 const ENT={amp:'&',apos:"'",quot:'"',lt:'<',gt:'>',nbsp:' ',rsquo:'\u2019',lsquo:'\u2018',rdquo:'\u201d',ldquo:'\u201c',hellip:'\u2026',mdash:'\u2014',ndash:'\u2013'};
 function decodeEnt(t){return String(t).replace(/&(#x[0-9a-f]{1,6}|#\d{1,7}|[a-z]{2,8});/gi,(m,e)=>{
